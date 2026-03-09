@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Simple New Tab Redirect",
+  "short_name": "SNTR",
+  "description": "Redirects new tab to a custom page.",
+  "version": "1.0.0",
+  "chrome_url_overrides": {
+    "newtab": "main.html"
+  },
+  "options_page": "options.html",
+  "permissions": ["storage"],
+  "host_permissions": ["file:///", "*://*"],
+  "minimum_chrome_version": "89"
+}
